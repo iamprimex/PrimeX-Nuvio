@@ -1,0 +1,1108 @@
+
+[
+  {
+    "id": "d3d3ece6-4d2e-4f0a-a44a-0b7cb9d25f11",
+    "title": "OTT & Studios",
+    "folders": [
+      {
+        "id": "d0c3f44c-c603-4c83-b340-4ae7056ff8ca",
+        "title": "Netflix",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "netflix-movies",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "netflix-series",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/netflix_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/netflix.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "catalogId": "netflix-movies"
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "catalogId": "netflix-series"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "deff66f1-9b4b-4b04-8664-494b5e6c3a72",
+        "title": "Prime Video",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "prime-video-movies",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "prime-video-series",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/prime_video_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/prime_video.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "catalogId": "prime-video-movies"
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "catalogId": "prime-video-series"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "ca7bb512-c0eb-4482-82de-cd21037b63ed",
+        "title": "HBO Max",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "HBO",
+            "sortBy": "popularity.desc",
+            "tmdbId": 49,
+            "addonId": null,
+            "filters": null,
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "NETWORK"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/hbo_max_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/hbo_max.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "acc0f17e-3c1a-459b-ae97-fcbf00d14b3e",
+        "title": "Apple TV+",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Apple TV+",
+            "sortBy": "popularity.desc",
+            "tmdbId": 2552,
+            "addonId": null,
+            "filters": null,
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "NETWORK"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/apple_tv_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/apple_tv.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "eae741f9-5a57-46cd-92a9-eeb67437d510",
+        "title": "Disney+",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "disney-plus-movies",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "disney-plus-series",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": null,
+            "genre": null,
+            "title": "Walt Disney Pictures",
+            "sortBy": "popularity.desc",
+            "tmdbId": 2,
+            "addonId": null,
+            "filters": null,
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/disney_plus_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/disney_plus.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "catalogId": "disney-plus-movies"
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "com.nuvio.tmdb.catalogs",
+            "catalogId": "disney-plus-series"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "51144ebf-1632-499c-9d23-ffa542cc85a3",
+        "title": "JioHotstar",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "JioHotstar Movies",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": 37936132,
+            "tmdbSourceType": null
+          },
+          {
+            "type": null,
+            "genre": null,
+            "title": "JioHotstar Series",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": 37936132,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/jiohotstar_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/jio_hotstar.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "7e163db9-2a7e-4ace-9ac6-52010e185fdc",
+        "title": "Paramount+",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Paramount+ Series",
+            "sortBy": "popularity.desc",
+            "tmdbId": 4330,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": null,
+              "withOriginalLanguage": null,
+              "withOriginCountry": null,
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": null,
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "NETWORK"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/paramount_plus_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/paramount_plus.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "ca009015-f831-4ea6-a764-eaa205459334",
+        "title": "Warner Bros",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Warner Bros.",
+            "sortBy": "popularity.desc",
+            "tmdbId": 174,
+            "addonId": null,
+            "filters": null,
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "type": null,
+            "genre": null,
+            "title": "Warner Movies",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": 20919258,
+            "tmdbSourceType": null
+          },
+          {
+            "type": null,
+            "genre": null,
+            "title": "Warner Series",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": 20919258,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/warner_bros_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/warner_bros.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "fba9e9e5-6189-4f42-9650-b93145c2cbda",
+        "title": "Marvel Studios",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Marvel Studios",
+            "sortBy": "popularity.desc",
+            "tmdbId": 420,
+            "addonId": null,
+            "filters": null,
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "type": null,
+            "genre": null,
+            "title": "Marvel Series",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": 36909266,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/marvel_studios_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/marvel_studios.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "e073e426-5d58-4116-a2d8-0d3f6184e5fd",
+        "title": "Hulu",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Hulu",
+            "sortBy": "popularity.desc",
+            "tmdbId": 453,
+            "addonId": null,
+            "filters": null,
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "NETWORK"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/hulu_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/hulu.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "24848c57-9704-4441-b82c-bcb450b3a9d0",
+        "title": "Peacock",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Peacock Series",
+            "sortBy": "popularity.desc",
+            "tmdbId": 3353,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": null,
+              "withOriginalLanguage": null,
+              "withOriginCountry": null,
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": null,
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "NETWORK"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/peacock_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/peacock.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "7450d090-aa04-4df8-8b4b-9c593ba9c169",
+        "title": "Discovery+",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Discovery+ Series",
+            "sortBy": "popularity.desc",
+            "tmdbId": 4353,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": null,
+              "withOriginalLanguage": null,
+              "withOriginCountry": null,
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": null,
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "NETWORK"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/discovery_plus_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/discovery_plus.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "bbaf346f-eaaf-4d16-a4bf-5605c5d60aff",
+        "title": "Lionsgate Play",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Lionsgate Play",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": 20919079,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/lionsgate_play_banner.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "2cf82b26-661f-4ec1-8b73-2f944a37d2f2",
+        "title": "Star Wars",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Star Wars Movies",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": 2233867,
+            "tmdbSourceType": null
+          },
+          {
+            "type": null,
+            "genre": null,
+            "title": "Star Wars Series",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": 2233867,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/star_wars_banner.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "6c2e178f-0b7c-4783-8e3c-a8e0113de6a7",
+        "title": "Pixar",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Pixar Movies",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": 801240,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/pixar_banner.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "53aae5cd-e1b6-4129-83ba-4544e3eb3f1c",
+        "title": "SonyLIV",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "SonyLIV",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": 20919033,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/sony_liv_banner.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "d5d43221-96dc-41d0-90b6-7e25246adedf",
+        "title": "ZEE5",
+        "sources": [],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/zee5_banner.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "3558fc7f-0733-4734-acc0-f057482615f6",
+        "title": "National Geographic",
+        "sources": [],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/national_geographic_banner.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": null
+  },
+  {
+    "id": "0a69bdf4-eee4-419f-830e-630f33b39826",
+    "title": "Animation",
+    "folders": [
+      {
+        "id": "4e992e91-a266-4fa7-a860-835e42587d3a",
+        "title": "Cartoon Network",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "com.kartoons.addon",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "kartoons_movies",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "com.kartoons.addon",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "kartoons_shows",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/cartoon_network_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/cartoon_network.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "com.kartoons.addon",
+            "catalogId": "kartoons_movies"
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "com.kartoons.addon",
+            "catalogId": "kartoons_shows"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "50fbc4d0-1d84-47d1-9783-37c04b3fcf2f",
+        "title": "Crunchyroll",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Crunchyroll",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": 23926987,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/crunchyroll_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/crunchyroll.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "00b53238-f97d-450f-95ec-6a1b79b65ce2",
+        "title": "Anikoto",
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/anikoto_banner.webp",
+        "focusGifUrl": null,
+        "focusGifEnabled": true,
+        "coverEmoji": null,
+        "tileShape": "landscape",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "com.cncverse.stremiobridge.pghfn4qg89njpzz",
+            "type": "other",
+            "catalogId": "cnc_AniKoto_other",
+            "genre": null,
+            "tmdbSourceType": null,
+            "title": null,
+            "tmdbId": null,
+            "traktListId": null,
+            "mediaType": null,
+            "sortBy": null,
+            "sortHow": null,
+            "filters": null
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "com.cncverse.stremiobridge.pghfn4qg89njpzz",
+            "type": "other",
+            "catalogId": "cnc_AniKoto_other",
+            "genre": null
+          }
+        ],
+        "heroBackdropUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": null
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": null
+  },
+  {
+    "id": "e50b665f-413f-4ea6-8079-ea6c3b91b4c8",
+    "title": "Discover",
+    "folders": [
+      {
+        "id": "6a51ccbf-f343-4e00-97d7-6fde805cea45",
+        "title": "Tubi TV",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.community.tubi.movies",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "tubi-movies",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/tubi_tv.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/tubi.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "org.community.tubi.movies",
+            "catalogId": "tubi-movies"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "67a09f9b-35bf-4263-89eb-72f19d052640",
+        "title": "YouTube",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Youtube Movies",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": 828384,
+            "tmdbSourceType": null
+          },
+          {
+            "type": null,
+            "genre": null,
+            "title": "Youtube Series",
+            "sortBy": "rank",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": null,
+            "sortHow": "asc",
+            "provider": "trakt",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": 828384,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/youtube_banner.webp",
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Animated%20Banners/youtube.webp",
+        "catalogSources": [],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "7a9330f8-d6cc-4995-934f-a796944a7af4",
+        "title": "MovieBox",
+        "sources": [
+          {
+            "type": "other",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "com.cncverse.stremiobridge.pghfn4qg89njpzz",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "cnc_MovieBox_other",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/movie_box_banner.webp",
+        "catalogSources": [
+          {
+            "type": "other",
+            "genre": null,
+            "addonId": "com.cncverse.stremiobridge.pghfn4qg89njpzz",
+            "catalogId": "cnc_MovieBox_other"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "e173ae8d-cae3-4298-bcf2-5711e8e831dc",
+        "title": "4K HDHUB",
+        "sources": [
+          {
+            "type": "other",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "com.cncverse.stremiobridge.pghfn4qg89njpzz",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "cnc_4KHDHUB_other",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "other",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "com.cncverse.stremiobridge.pghfn4qg89njpzz",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "cnc_HDHub4U_other",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/iamprimex/PrimeX-Nuvio/builds/PrimeX-Collection/Banners/4khdhub_banner.webp",
+        "catalogSources": [
+          {
+            "type": "other",
+            "genre": null,
+            "addonId": "com.cncverse.stremiobridge.pghfn4qg89njpzz",
+            "catalogId": "cnc_4KHDHUB_other"
+          },
+          {
+            "type": "other",
+            "genre": null,
+            "addonId": "com.cncverse.stremiobridge.pghfn4qg89njpzz",
+            "catalogId": "cnc_HDHub4U_other"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": null
+  },
+  {
+    "id": "520d3f6d-06c8-42a9-b82d-53108bd9254b",
+    "title": "Other",
+    "folders": [],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": false,
+    "backdropImageUrl": null
+  }
+]
